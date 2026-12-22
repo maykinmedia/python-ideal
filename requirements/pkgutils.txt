@@ -6,7 +6,7 @@ flakeplus>=1.1
 tox>=2.3.1
 sphinx2rst>=1.0
 pydocstyle==2.0.0
-docutils==0.13.1
+docutils==0.23.1
 readme-renderer==17.2
 check-manifest==0.35
 twine>=1.9.1
